@@ -1,0 +1,21 @@
+# uv / Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.vercel
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
